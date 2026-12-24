@@ -2,7 +2,7 @@
 """
 Pomodoro AI — manage focus sessions, breaks, and productivity analytics. MEOK AI Labs."""
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import json
 from datetime import datetime, timezone
